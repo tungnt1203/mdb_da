@@ -1,0 +1,2 @@
+class OnlineRetail < ApplicationRecord
+end
